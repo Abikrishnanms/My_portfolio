@@ -1,50 +1,63 @@
 [
   {
-    "category": "Programming Languages",
+    "category": "Generative AI & Agentic AI",
     "items": [
-      { "name": "Python", "level": 95, "icon": "code" },
-      { "name": "Java", "level": 85, "icon": "code" },
-      { "name": "JavaScript", "level": 88, "icon": "code" },
-      { "name": "TypeScript", "level": 82, "icon": "code" },
-      { "name": "SQL", "level": 90, "icon": "database" }
+      { "name": "Large Language Models (LLMs)", "level": 92, "icon": "sparkles" },
+      { "name": "Retrieval-Augmented Generation (RAG)", "level": 92, "icon": "search" },
+      { "name": "Multi-Agent Orchestration", "level": 90, "icon": "cpu" },
+      { "name": "LoRA / QLoRA Fine-Tuning (PEFT)", "level": 86, "icon": "sliders" },
+      { "name": "Open-Source LLMs (Qwen, Ollama)", "level": 85, "icon": "terminal" },
+      { "name": "Gemini & Anthropic APIs", "level": 90, "icon": "zap" },
+      { "name": "Embeddings & Semantic Search", "level": 90, "icon": "layers" }
     ]
   },
   {
-    "category": "Data Science & AI Libraries",
+    "category": "Machine Learning, Deep Learning & NLP",
     "items": [
-      { "name": "Pandas", "level": 92, "icon": "bar-chart-2" },
-      { "name": "NumPy", "level": 90, "icon": "cpu" },
-      { "name": "Scikit-Learn", "level": 88, "icon": "activity" },
-      { "name": "PyTorch", "level": 84, "icon": "zap" },
-      { "name": "TensorFlow", "level": 80, "icon": "box" },
-      { "name": "Matplotlib & Seaborn", "level": 90, "icon": "pie-chart" }
+      { "name": "PyTorch", "level": 88, "icon": "flame" },
+      { "name": "Hugging Face Transformers", "level": 88, "icon": "box" },
+      { "name": "TensorFlow", "level": 82, "icon": "box" },
+      { "name": "Scikit-Learn", "level": 92, "icon": "activity" },
+      { "name": "XGBoost & Random Forest", "level": 88, "icon": "trending-up" },
+      { "name": "Time-Series Forecasting", "level": 88, "icon": "clock" },
+      { "name": "Reinforcement Learning", "level": 82, "icon": "compass" },
+      { "name": "NLTK & TF-IDF", "level": 90, "icon": "file-text" },
+      { "name": "HDBSCAN & Clustering", "level": 84, "icon": "scatter-chart" }
     ]
   },
   {
-    "category": "Frameworks",
+    "category": "Data Engineering, Big Data & Vector DBs",
     "items": [
-      { "name": "React", "level": 88, "icon": "layout" },
-      { "name": "NextJS", "level": 85, "icon": "globe" },
-      { "name": "FastAPI", "level": 90, "icon": "server" },
-      { "name": "Flask", "level": 85, "icon": "feather" }
+      { "name": "Apache Spark (PySpark)", "level": 88, "icon": "zap" },
+      { "name": "Medallion Architecture (Bronze/Silver/Gold)", "level": 88, "icon": "layers" },
+      { "name": "ETL & Data Quality Validation", "level": 92, "icon": "check-circle" },
+      { "name": "PostgreSQL", "level": 92, "icon": "database" },
+      { "name": "pgvector & Qdrant", "level": 90, "icon": "database" },
+      { "name": "DuckDB & Parquet", "level": 86, "icon": "hard-drive" },
+      { "name": "MongoDB & SQLAlchemy", "level": 84, "icon": "database" },
+      { "name": "RabbitMQ & Redis", "level": 82, "icon": "server" }
     ]
   },
   {
-    "category": "Tools & Databases",
+    "category": "Programming, Analytics & BI",
     "items": [
+      { "name": "Python", "level": 96, "icon": "code" },
+      { "name": "SQL (PostgreSQL)", "level": 92, "icon": "database" },
+      { "name": "Pandas & NumPy", "level": 94, "icon": "bar-chart-2" },
+      { "name": "Power BI & KPI Reporting", "level": 88, "icon": "line-chart" },
+      { "name": "Matplotlib & Seaborn", "level": 90, "icon": "pie-chart" },
+      { "name": "EDA & Data Storytelling", "level": 92, "icon": "eye" }
+    ]
+  },
+  {
+    "category": "Backend, Frontend & MLOps",
+    "items": [
+      { "name": "FastAPI & Pydantic", "level": 92, "icon": "server" },
+      { "name": "Docker & Docker Compose", "level": 86, "icon": "container" },
+      { "name": "React & Next.js", "level": 85, "icon": "layout" },
+      { "name": "Streamlit", "level": 90, "icon": "globe" },
       { "name": "Git & GitHub", "level": 92, "icon": "git-branch" },
-      { "name": "Docker", "level": 80, "icon": "container" },
-      { "name": "PostgreSQL", "level": 88, "icon": "database" },
-      { "name": "Power BI", "level": 85, "icon": "line-chart" },
-      { "name": "VS Code / Cursor", "level": 95, "icon": "terminal" }
-    ]
-  },
-  {
-    "category": "Cloud Platforms",
-    "items": [
-      { "name": "AWS", "level": 78, "icon": "cloud" },
-      { "name": "Azure", "level": 75, "icon": "cloud-lightning" },
-      { "name": "Google Cloud", "level": 80, "icon": "cloud-rain" }
+      { "name": "Spec-Driven Development (SDD)", "level": 88, "icon": "clipboard" }
     ]
   }
 ]

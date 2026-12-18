@@ -1,21 +1,28 @@
 {
-  "name": "Abi Krishnan",
+  "name": "Abikrishnan M S",
+  "shortName": "Abi Krishnan",
   "titles": [
-    "M.Sc. Computer Science (Data Analytics) Student",
-    "AI & Machine Learning Enthusiast",
-    "Data Analyst",
-    "Software Developer"
+    "Data Scientist",
+    "Agentic AI & GenAI Engineer",
+    "AI / ML Engineer"
   ],
   "heroSubtitle": "M.Sc. Computer Science (Data Analytics) · Digital University Kerala",
-  "tagline": "Learning. Building. Innovating. Growing.",
-  "bio": "Hello! I'm Abi Krishnan, an M.Sc. Computer Science (Data Analytics) student with a passion for technology, innovation, and continuous learning. I enjoy exploring new ideas, solving challenging problems, and building solutions that create meaningful real-world impact. My interests include Artificial Intelligence, Machine Learning, Data Analytics, Software Development, and emerging technologies. I am constantly expanding my knowledge by learning new tools, frameworks, and programming concepts while applying them through practical, hands-on experiences. I believe that learning never stops. Every new challenge is an opportunity to improve my technical skills, analytical thinking, and creativity. I enjoy collaborating with others, sharing knowledge, and contributing to projects that encourage innovation and personal growth. I strive to write clean, efficient, and scalable solutions while maintaining a strong focus on problem-solving and continuous improvement. Whether I'm learning a new technology, experimenting with ideas, or working on a project, my goal is always to grow as a developer and create solutions that make a positive impact. As I continue my journey, I look forward to collaborating with like-minded people, gaining industry experience, and contributing to exciting opportunities in the fields of AI, data, and software engineering. 'Learning. Building. Innovating. Growing.'",
+  "heroSummary": "M.Sc. Computer Science (Data Analytics) student with a Physics & Machine Learning background — passionate about turning complex data and modern AI into practical, reliable applications.",
+  "tagline": "Curious mind. Clean systems. Real-world impact.",
+  "bio": "M.Sc. Computer Science (Data Analytics) student at Digital University Kerala with a B.Sc. in Physics with Machine Learning (CGPA 8.5/10), focused on Data Science, AI/ML, and Agentic AI.",
+  "aboutParagraphs": [
+    "Hi, I'm Abikrishnan — an M.Sc. Computer Science (Data Analytics) student at Digital University Kerala with a background in Physics and Machine Learning (CGPA 8.5/10). Starting out in Physics taught me how to break down unfamiliar problems from first principles, stay curious, and look for the real story behind the numbers.",
+    "Over time, that curiosity grew into a focus on Data Science, Machine Learning, and Agentic AI. I enjoy taking messy, open-ended challenges and turning them into practical systems — whether that means uncovering patterns in data, training predictive models, or designing intelligent AI workflows that help people work faster and make better decisions.",
+    "Rather than stopping at experiments in a notebook, I love seeing ideas all the way through to working software: clean data pipelines, dependable APIs, and clear interfaces that people can actually use. I value teamwork, clear communication, and continuous learning in everything I build.",
+    "Right now, I'm looking for full-time roles and internships in Data Science, AI/ML, or Agentic AI where I can contribute to meaningful projects, learn from great teams, and keep growing as a builder."
+  ],
   "avatar": "/avatar.jpg",
-  "recruiterStatus": "Open for Remote Internships & Opportunities",
+  "recruiterStatus": "Open to Data Science, AI/ML & Agentic AI Roles / Internships",
+  "availability": "Available for Full-Time Roles & Internships · Remote / Hybrid / On-site",
   "resumeUrl": "/resume.html",
   "stats": [
-    { "label": "BSc Physics CGPA", "value": "8.5 / 10" },
-    { "label": "Projects Built", "value": "6+" },
-    { "label": "SVM Model Accuracy", "value": "98.6%" },
-    { "label": "Certifications", "value": "3" }
+    { "label": "B.Sc. Physics CGPA", "value": "8.5 / 10" },
+    { "label": "Projects Built", "value": "12+" },
+    { "label": "Certifications", "value": "6" }
   ]
 }

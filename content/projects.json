@@ -1,103 +1,207 @@
 [
   {
     "id": 1,
-    "title": "Email Spam Classification Using NLP & Machine Learning",
-    "category": "Completed ML & NLP",
-    "description": "Designed and deployed an end-to-end NLP pipeline with header stripping, lemmatization, stopword removal, URL tokenization, and TF-IDF vectorization (10,000 features).",
+    "title": "BidPilot — Autonomous Agentic AI Tender Intelligence & Proposal Platform",
+    "category": "Agentic AI & RAG",
+    "filterGroup": "Agentic AI & RAG",
+    "featured": true,
+    "status": "Completed",
+    "impactMetric": "pgvector RAG + Anti-Hallucination Audit",
+    "description": "Autonomous multi-agent AI platform that ingests unstructured tender PDFs, breaks down procurement requirements, matches them against company capabilities via PostgreSQL pgvector RAG, and drafts evidence-grounded proposals with an adversarial anti-hallucination guardrail.",
     "features": [
-      "98.6% accuracy & 97.9% F1-score on 840 held-out test emails",
-      "TF-IDF vectorization (10,000 features, unigrams + bigrams)",
-      "SpamAssassin Corpus dataset (4,198 emails)",
-      "Deployed interactive Streamlit web application"
+      "Deterministic semantic RAG over 384-dimensional embeddings (all-MiniLM-L6-v2) in PostgreSQL pgvector",
+      "Multi-agent triage, compliance evidence matching, and Markdown proposal drafting powered by Gemini & Anthropic LLMs",
+      "Strict anti-hallucination audit guardrail verifying every claim against cited company evidence",
+      "FastAPI backend with Pydantic-validated structured outputs, React 19 workspace, and Docker Compose orchestration"
+    ],
+    "tech": ["Python", "Agentic AI", "RAG", "FastAPI", "PostgreSQL", "pgvector", "Gemini", "Anthropic", "React", "Docker"],
+    "github": "https://github.com/Abikrishnanms/Bid_Pilot"
+  },
+  {
+    "id": 2,
+    "title": "FoodFlow — Enterprise Food Delivery Lakehouse & NLQ Analytics Platform",
+    "category": "Data Engineering & BI",
+    "filterGroup": "Data Engineering & Big Data",
+    "featured": true,
+    "status": "Live Deployed",
+    "impactMetric": "2.29M+ Records · 73.1% Storage Saved",
+    "description": "Production cloud data engineering lakehouse and conversational business intelligence platform processing 2,294,057 food delivery transactions across 5 normalized entities, featuring a Medallion architecture and an AST-validated Natural Language Query (NLQ) engine.",
+    "features": [
+      "Automated 3-stage ETL pipeline over 2.29M+ records across 5 tables with 16 automated data-quality validation gates",
+      "Medallion Cloud Lakehouse (Bronze → Silver → Gold) on Supabase Storage & DuckDB achieving 73.1% storage reduction",
+      "Safe Natural Language Query (NLQ) engine translating plain English into AST-validated read-only PostgreSQL queries",
+      "Live React 19 executive dashboard on Vercel + FastAPI REST API on Render (46 automated tests passed)"
+    ],
+    "tech": ["Python", "FastAPI", "PostgreSQL 16", "DuckDB", "Supabase", "React 19", "Docker", "ETL", "Text-to-SQL"],
+    "github": "https://github.com/Abikrishnanms/data_engineering_food_analytics_platform",
+    "liveUrl": "https://foodflow-analytics-ashen.vercel.app",
+    "apiDocsUrl": "https://foodflow-api-xil0.onrender.com/docs"
+  },
+  {
+    "id": 3,
+    "title": "GridPulse — Big Data Household Energy Analytics & Optimization Platform",
+    "category": "Big Data & Machine Learning",
+    "filterGroup": "Data Engineering & Big Data",
+    "featured": true,
+    "status": "Completed",
+    "impactMetric": "7.6 GB · 167.9M+ Readings",
+    "description": "Distributed PySpark lakehouse and ML forecasting platform processing a ~7.6 GB London smart-meter dataset (167.9M+ raw readings) with Medallion validation, appliance-level load attribution, and a personalized energy optimization & what-if savings simulator.",
+    "features": [
+      "Distributed PySpark pipeline processing 167,932,474 raw readings into 167,811,461 clean deduplicated Silver records (99.9967% valid)",
+      "Rule-based Bronze/Silver/Gold Parquet validation isolating 5,560 malformed rows and 115,453 composite-key duplicates",
+      "Chronological ML demand forecasting, appliance energy profiling, and safety-constrained curtailment recommender",
+      "Starlette REST API and unified React dashboard with interactive what-if savings simulations"
+    ],
+    "tech": ["PySpark", "Apache Spark", "Parquet", "PostgreSQL", "Power BI", "Machine Learning", "React"],
+    "github": "https://github.com/Abikrishnanms/GRID_PULSE"
+  },
+  {
+    "id": 4,
+    "title": "TalentLens — Agentic AI Job Intelligence & Validation Platform",
+    "category": "Agentic AI & Vector Search",
+    "filterGroup": "Agentic AI & RAG",
+    "featured": true,
+    "status": "Active Development",
+    "impactMetric": "Multi-Agent + Qdrant Vector Search",
+    "description": "Multi-agent job discovery, validation, and career intelligence platform pairing autonomous Job Discovery and Validation agents with Qdrant semantic search, resume intelligence, and LLM-assisted evidence verification.",
+    "features": [
+      "Multi-agent pipeline combining Job Discovery and Validation agents with rule-based checks, duplicate detection, and LLM review",
+      "Semantic job search, candidate matching, and career assistant powered by PostgreSQL and Qdrant vector database",
+      "FastAPI backend with Ollama/Tavily integration and React + Vite single-page interface",
+      "Engineered following Spec-Driven Development (SDD) practices"
+    ],
+    "tech": ["Python", "Agentic AI", "FastAPI", "React", "PostgreSQL", "Qdrant", "Ollama", "LLM Validation"],
+    "github": "https://github.com/Abikrishnanms/ASWIN_SIR_PROJECT"
+  },
+  {
+    "id": 5,
+    "title": "Metro Passenger Flow Prediction System",
+    "category": "Deep Learning & Time-Series",
+    "filterGroup": "ML & Deep Learning",
+    "featured": false,
+    "status": "Completed",
+    "impactMetric": "68,508 Trips · Hybrid Transformer",
+    "description": "Hybrid GFM + Transformer + Markov Chain time-series forecasting system trained on 68,508 Delhi Metro trips and a Kochi Metro dataset to predict station-level passenger flow, peak congestion hours, and crowd density.",
+    "features": [
+      "Hybrid GFM + Transformer + Markov Chain architecture capturing temporal and transition dynamics",
+      "Evaluated across 68,508 Delhi Metro trips alongside a Kochi Metro dataset",
+      "Station-level peak hour traffic and crowd density forecasting"
+    ],
+    "tech": ["Python", "Transformer", "Markov Chain", "Scikit-Learn", "Pandas", "Time-Series", "Matplotlib"],
+    "github": "https://github.com/Abikrishnanms"
+  },
+  {
+    "id": 6,
+    "title": "RL-Based Control of Sentiment- & Trust-Aware Competitive Diffusion",
+    "category": "Reinforcement Learning & AI",
+    "filterGroup": "ML & Deep Learning",
+    "featured": false,
+    "status": "Research",
+    "impactMetric": "RL Network Diffusion Control",
+    "description": "Reinforcement learning control framework modeling competitive information diffusion across social networks while dynamically accounting for node-level sentiment and interpersonal trust weights.",
+    "features": [
+      "Reinforcement learning control policy for competitive influence and diffusion optimization",
+      "Models sentiment polarity and trust propagation between connected network nodes"
+    ],
+    "tech": ["Python", "Reinforcement Learning", "Social Network Modeling", "Graph Dynamics"],
+    "github": "https://github.com/Abikrishnanms"
+  },
+  {
+    "id": 7,
+    "title": "CarrerAI — Distributed Multi-Agent Job Orchestrator",
+    "category": "Agentic AI & Distributed Systems",
+    "filterGroup": "Agentic AI & RAG",
+    "featured": false,
+    "status": "Completed",
+    "impactMetric": "RabbitMQ + Multi-Agent Pipeline",
+    "description": "Event-driven multi-agent platform coordinating Search, Scraper, Cleaning, Skill Extraction, Classification, and Recommendation agents over RabbitMQ and Redis with PostgreSQL storage and a Streamlit dashboard.",
+    "features": [
+      "Orchestrator Agent coordinating distributed worker agents asynchronously via RabbitMQ & Redis",
+      "Automated multi-platform job scraping, NLP skill extraction, classification, and personalized matching",
+      "Containerized with Docker and backed by PostgreSQL + Streamlit analytics UI"
+    ],
+    "tech": ["Python", "Multi-Agent Systems", "RabbitMQ", "Redis", "PostgreSQL", "Docker", "Streamlit"],
+    "github": "https://github.com/Abikrishnanms/CARRER-AI"
+  },
+  {
+    "id": 8,
+    "title": "Email Spam Classification Using NLP & Machine Learning",
+    "category": "NLP & Machine Learning",
+    "filterGroup": "ML & Deep Learning",
+    "featured": false,
+    "status": "Completed",
+    "impactMetric": "98.6% Accuracy · 97.9% F1",
+    "description": "End-to-end NLP classification pipeline with header stripping, lemmatization, stopword removal, URL tokenization, and 10,000-feature TF-IDF vectorization benchmarked between Multinomial Naive Bayes and Linear SVM.",
+    "features": [
+      "98.6% accuracy & 97.9% F1-score with LinearSVC (vs. 93.7% Naive Bayes) on 840 held-out test emails",
+      "Trained on SpamAssassin Corpus (4,198 emails) with only 10 false positives for production reliability",
+      "Interactive Streamlit web app for real-time inference and spam probability scoring"
     ],
     "tech": ["Python", "Scikit-Learn", "NLTK", "TF-IDF", "LinearSVC", "Streamlit"],
     "github": "https://github.com/abikrishnanmsds25-web/Email-Classification-Using-NLP-and-Machine-Learning"
   },
   {
-    "id": 2,
-    "title": "Water Quality Classification for Safe Drinking Prediction",
-    "category": "Completed ML Project",
-    "description": "Machine learning classification engine predicting water potability from physicochemical attributes to ensure safe drinking water.",
+    "id": 9,
+    "title": "Personal Finance Tracker — Data Analytics Dashboard",
+    "category": "Data Analytics & BI",
+    "filterGroup": "Data Analytics & BI",
+    "featured": false,
+    "status": "Completed",
+    "impactMetric": "Power BI + Pandas ETL",
+    "description": "Automated Pandas pipeline that ingests, cleans, and classifies raw bank statement CSVs into an interactive Power BI dashboard featuring dynamic KPI cards, monthly trends, and top spending breakdowns.",
     "features": [
-      "Physicochemical water quality parameter classification",
-      "Model evaluation & metric optimization",
-      "Clean feature extraction pipeline"
+      "Automated CSV data cleaning & income vs. expense classification pipeline in Pandas",
+      "Interactive Power BI executive dashboard with KPI cards, trend charts, and category breakdowns"
+    ],
+    "tech": ["Python", "Pandas", "Power BI", "Matplotlib", "CSV Financial Data"],
+    "github": "https://github.com/Abikrishnanms"
+  },
+  {
+    "id": 10,
+    "title": "Water Quality Classification for Safe Drinking Prediction",
+    "category": "Machine Learning",
+    "filterGroup": "ML & Deep Learning",
+    "featured": false,
+    "status": "Completed",
+    "impactMetric": "Classification Pipeline",
+    "description": "Machine learning classification engine predicting water potability from physicochemical water quality parameters with exploratory analysis and metric optimization.",
+    "features": [
+      "Physicochemical parameter preprocessing and missing-value imputation",
+      "Model benchmarking, EDA visualizations, and classification metric tuning"
     ],
     "tech": ["Python", "Scikit-Learn", "Pandas", "Matplotlib", "Seaborn"],
     "github": "https://github.com/abikrishnanmsds25-web/WATER-QUALITY-CLASSIFICATION-FOR-SAFE-DRINKING-PREDICTION"
   },
   {
-    "id": 3,
+    "id": 11,
     "title": "Crop Recommendation System Using Soil & Climate Data",
-    "category": "Completed ML Project",
-    "description": "Smart agricultural machine learning model recommending optimal crops based on soil nutrients (N, P, K), temperature, humidity, and rainfall.",
+    "category": "Machine Learning",
+    "filterGroup": "ML & Deep Learning",
+    "featured": false,
+    "status": "Completed",
+    "impactMetric": "Multi-Class Recommender",
+    "description": "Agricultural machine learning recommender predicting optimal crops from soil nutrient profiles (N, P, K) and environmental factors including temperature, humidity, and rainfall.",
     "features": [
-      "Soil nutrient (N, P, K) parameter modeling",
-      "Environmental climate data integration",
-      "Multi-class crop recommendation"
+      "Soil nutrient (N, P, K) and climate feature modeling",
+      "Multi-class classification recommender across crop varieties"
     ],
     "tech": ["Python", "Scikit-Learn", "Pandas", "NumPy"],
     "github": "https://github.com/abikrishnanmsds25-web/CROP-RECOMMENDATION-SYSTEM-USING-SOIL-AND-CLIMATE-DATA"
   },
   {
-    "id": 4,
-    "title": "Job-Segmentation using Agentic AI",
-    "category": "Agentic AI Project",
-    "description": "Multi-agent autonomous AI system for intelligent job role segmentation, candidate skill-matching, and automated recruitment workflows.",
+    "id": 12,
+    "title": "Solar Panel Tilt Angle Prediction & Physics Learning App",
+    "category": "Academic ML & Python",
+    "filterGroup": "ML & Deep Learning",
+    "featured": false,
+    "status": "Completed",
+    "impactMetric": "ML + Interactive Simulation",
+    "description": "Predictive ML model estimating optimal solar panel tilt angles for energy efficiency alongside an interactive Python GUI application for physics trajectory simulations.",
     "features": [
-      "Multi-agent autonomous task orchestration",
-      "LangChain multi-agent workflow architecture"
+      "Solar irradiance feature engineering and optimal tilt prediction",
+      "Interactive Python simulation GUI for trajectory dynamics visualization"
     ],
-    "tech": ["Python", "Agentic AI", "LangChain", "LLMs", "Multi-Agent Systems"],
-    "github": "https://github.com/Abikrishnanms/multi_agent_orchestrator_using_langchain"
-  },
-  {
-    "id": 5,
-    "title": "Physics Learning Application",
-    "category": "Python Application",
-    "description": "Interactive Python-based educational application for visual physics simulations and trajectory dynamics visualization.",
-    "features": [
-      "Interactive physics formula simulators",
-      "Visual trajectory & dynamics rendering"
-    ],
-    "tech": ["Python", "Matplotlib", "GUI"],
+    "tech": ["Python", "Scikit-Learn", "Pandas", "Matplotlib", "GUI"],
     "github": "https://github.com/Abikrishnanms/PHYSICS_LEARNING_APP"
-  },
-  {
-    "id": 6,
-    "title": "Solar Panel Tilt Angle Prediction using Machine Learning",
-    "category": "Academic ML Project",
-    "description": "Developed a machine learning predictive model to determine the optimal tilt angle of solar panels to maximize energy collection efficiency.",
-    "features": [
-      "Solar irradiance feature engineering",
-      "Predictive optimization algorithm"
-    ],
-    "tech": ["Python", "Scikit-Learn", "Pandas", "Matplotlib"],
-    "github": "https://github.com/Abikrishnanms"
-  },
-  {
-    "id": 7,
-    "title": "Metro Passenger Prediction System",
-    "category": "Ongoing ML Project",
-    "description": "Time-series forecasting and machine learning system to predict metro station passenger flow, peak traffic hours, and crowd density.",
-    "features": [
-      "Peak hour traffic & passenger flow forecasting",
-      "Time-series modeling & anomaly detection"
-    ],
-    "tech": ["Python", "Pandas", "Scikit-Learn", "Matplotlib", "Time-Series"],
-    "github": "https://github.com/Abikrishnanms"
-  },
-  {
-    "id": 8,
-    "title": "Personal Finance Tracker — Data Analytics Dashboard",
-    "category": "Data Analytics & BI",
-    "description": "Ingested, cleaned, and transformed raw bank statement CSV data to compute income vs. expense transactions and top spending categories.",
-    "features": [
-      "Automated CSV data cleaning & transformation pipeline in Pandas",
-      "Category-wise expense breakdown & top spending detection",
-      "Power BI interactive dashboard with dynamic KPI cards"
-    ],
-    "tech": ["Python", "Pandas", "Matplotlib", "Power BI", "CSV Financial Data"],
-    "github": "https://github.com/Abikrishnanms"
   }
 ]

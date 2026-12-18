@@ -7,7 +7,7 @@ import educationData from '../../content/education.json';
 import certificatesData from '../../content/certificates.json';
 import resumesData from '../../content/resumes.json';
 
-const contentMap: Record<string, any> = {
+const contentMap: Record<string, unknown> = {
   profile: profileData,
   socials: socialsData,
   skills: skillsData,

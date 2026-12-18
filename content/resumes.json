@@ -1,8 +1,8 @@
 [
   {
-    "id": "resume-official",
-    "title": "ABIKRISHNAN M S — Official Curriculum Vitae",
-    "description": "Full 2-page resume detailing MSc Computer Science (Data Analytics), BSc Physics (CGPA 8.5/10), NLP 98.6% SVM Classifier, Power BI dashboards, and Coursera certifications.",
+    "id": "resume-ai-ds",
+    "title": "Abikrishnan M S — Data Science, AI/ML & Agentic AI CV",
+    "description": "Updated curriculum vitae covering M.Sc. Computer Science (Data Analytics), Deep Learning & LoRA/QLoRA fine-tuning, Agentic AI & RAG platforms (BidPilot, TalentLens), Big Data & ETL lakehouses (GridPulse, FoodFlow), and verified certifications.",
     "fileName": "ABIKRISHNAN_M_S_RESUME.html",
     "fileUrl": "/resume.html",
     "date": "2026",
