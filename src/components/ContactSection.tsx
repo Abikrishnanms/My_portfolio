@@ -12,6 +12,7 @@ interface ContactSectionProps {
 export function ContactSection({ socials, availability, isDark }: ContactSectionProps) {
   const [copiedEmail, setCopiedEmail] = useState(false);
   const [copiedMessage, setCopiedMessage] = useState(false);
+  const [mailHint, setMailHint] = useState(false);
   const [senderName, setSenderName] = useState('');
   const [senderEmail, setSenderEmail] = useState('');
   const [inquiryType, setInquiryType] = useState('Full-Time Data Science / AI Role');
@@ -167,7 +168,7 @@ export function ContactSection({ socials, availability, isDark }: ContactSection
               Send a Quick Message
             </h3>
             <p className={`text-xs ${isDark ? 'text-slate-400' : 'text-slate-500'}`}>
-              Compose your message below and send it in one click via Gmail Web or your default mail client.
+              Compose your message below and send it via your default mail app (best for mobile or configured desktop apps) or directly in Gmail Web (best for desktop browsers).
             </p>
           </div>
 
@@ -235,25 +236,22 @@ export function ContactSection({ socials, availability, isDark }: ContactSection
 
           <div className="flex flex-wrap items-center gap-3 pt-1">
             <a
-              href={gmailUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-500 text-white text-xs font-semibold px-5 py-3 rounded-xl transition"
+              href={mailtoUrl}
+              onClick={() => setMailHint(true)}
+              className="inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-500 text-white text-xs font-semibold px-5 py-3 rounded-xl transition shadow-sm"
             >
-              <Send className="w-3.5 h-3.5" />
-              <span>Send via Gmail Web</span>
+              <Mail className="w-3.5 h-3.5" />
+              <span>Open Mail App (Mobile / Default)</span>
             </a>
 
             <a
-              href={mailtoUrl}
-              className={`inline-flex items-center gap-2 text-xs font-semibold px-4 py-3 rounded-xl border transition ${
-                isDark
-                  ? 'border-slate-700 text-slate-200 hover:bg-slate-800'
-                  : 'border-slate-200 text-slate-800 hover:bg-slate-100'
-              }`}
+              href={gmailUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-500 text-white text-xs font-semibold px-5 py-3 rounded-xl transition shadow-sm"
             >
-              <Mail className="w-3.5 h-3.5" />
-              <span>Open Mail App</span>
+              <Send className="w-3.5 h-3.5" />
+              <span>Send via Gmail Web (Desktop)</span>
             </a>
 
             <button
@@ -269,6 +267,13 @@ export function ContactSection({ socials, availability, isDark }: ContactSection
               <span>{copiedMessage ? 'Message Copied!' : 'Copy Message'}</span>
             </button>
           </div>
+
+          {mailHint && (
+            <p className={`text-xs leading-relaxed ${isDark ? 'text-blue-300' : 'text-blue-700'}`}>
+              Trying to open your device&apos;s default mail app. If nothing opens on desktop, use{' '}
+              <strong>Send via Gmail Web (Desktop)</strong> or <strong>Copy Message</strong>.
+            </p>
+          )}
         </div>
       </div>
     </section>

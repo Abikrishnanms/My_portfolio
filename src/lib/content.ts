@@ -6,6 +6,7 @@ import experienceData from '../../content/experience.json';
 import educationData from '../../content/education.json';
 import certificatesData from '../../content/certificates.json';
 import resumesData from '../../content/resumes.json';
+import galleryData from '../../content/gallery.json';
 
 const contentMap: Record<string, unknown> = {
   profile: profileData,
@@ -16,6 +17,7 @@ const contentMap: Record<string, unknown> = {
   education: educationData,
   certificates: certificatesData,
   resumes: resumesData,
+  gallery: galleryData,
 };
 
 export function getContentData<T>(filename: string): T {

@@ -71,3 +71,17 @@ export interface ResumeItem {
   date: string;
   isPrimary: boolean;
 }
+
+export interface EventImage {
+  src: string;
+  alt: string;
+}
+
+export interface EventItem {
+  id: number;
+  title: string;
+  date: string;
+  venue: string;
+  description: string;
+  images: EventImage[];
+}

@@ -1,14 +1,131 @@
 [
   {
-    "image": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80",
-    "caption": "Hackathon 1st Place Victory with Team"
+    "id": 1,
+    "title": "A Multi-Agent Framework for Authentic Job Information Retrieval and Recommendation",
+    "date": "September 4–5, 2026",
+    "venue": "41st National Convention of Mechanical Engineering (NCME) & National Seminar on Emerging Domains in Robotics and AI · The Institution of Engineers (India), Kerala State Centre",
+    "description": "Presented our research work titled \"A Multi-Agent Framework for Authentic Job Information Retrieval and Recommendation\" at the 41st National Convention of Mechanical Engineering (NCME) and the National Seminar on Emerging Domains in Robotics and AI, organized by The Institution of Engineers (India), Kerala State Centre.",
+    "images": [
+      {
+        "src": "/events/ncme-2026/01-presenting-talentlens.jpg",
+        "alt": "Presenting the TalentLens multi-agent job intelligence framework during the technical session"
+      },
+      {
+        "src": "/events/ncme-2026/02-seminar-stage.jpg",
+        "alt": "Team group photo at the National Seminar on Emerging Domains in Robotics and AI stage"
+      },
+      {
+        "src": "/events/ncme-2026/03-iei-entrance.jpg",
+        "alt": "Team outside The Institution of Engineers (India), Kerala State Centre"
+      },
+      {
+        "src": "/events/ncme-2026/04-team-presentation.jpg",
+        "alt": "Team presenting the real-time 8-stage pipeline architecture"
+      },
+      {
+        "src": "/events/ncme-2026/05-audience-session.jpg",
+        "alt": "Live seminar presentation and Q&A session"
+      }
+    ]
   },
   {
-    "image": "https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=800&q=80",
-    "caption": "Presenting Data Analytics Research at National Conference"
+    "id": 2,
+    "title": "VENTURA 2026 Business Plan Competition — Pitching M.I.N.I.Q. (Team M-BIS)",
+    "date": "2026",
+    "venue": "Digital University Kerala · Institution's Innovation Council (IIC)",
+    "description": "Team M-BIS pitched our startup concept M.I.N.I.Q. (Makeovers Instantly, Nearby, Independent & Quick) at the VENTURA 2026 Business Plan Competition — an on-demand platform connecting consumers directly with independent grooming professionals for instant, at-home services. From defining revenue models to crafting our interactive handmade pitch poster, the experience brought invaluable feedback from the judges and participation certificates.",
+    "images": [
+      {
+        "src": "/events/ventura-2026/01-certificate-award.jpg",
+        "alt": "Receiving the VENTURA 2026 Certificate of Participation at Digital University Kerala"
+      },
+      {
+        "src": "/events/ventura-2026/02-stage-pitch.jpg",
+        "alt": "Team M-BIS pitching M.I.N.I.Q. on stage during VENTURA 2026"
+      },
+      {
+        "src": "/events/ventura-2026/03-poster-presentation.jpg",
+        "alt": "Presenting the interactive handmade M.I.N.I.Q. pitch poster to judges"
+      },
+      {
+        "src": "/events/ventura-2026/04-judges-feedback.jpg",
+        "alt": "Discussing revenue models and solution architecture with judges"
+      },
+      {
+        "src": "/events/ventura-2026/05-innovation-highlights.jpg",
+        "alt": "Team M-BIS presenting Innovation Highlights on stage"
+      },
+      {
+        "src": "/events/ventura-2026/06-poster-making.jpg",
+        "alt": "Team M-BIS crafting the handmade pitch poster"
+      }
+    ]
   },
   {
-    "image": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=80",
-    "caption": "Mentoring Junior Students in Python & Machine Learning"
+    "id": 3,
+    "title": "Kubernetes Kerala Trivandrum Meetup 2026",
+    "date": "June 24, 2026",
+    "venue": "Technopark, Thiruvananthapuram, Kerala",
+    "description": "Attended the Kubernetes Kerala Trivandrum Meetup 2026 at Technopark, engaging with the local cloud-native and AI engineering community through sessions on Transforming Enterprise Operations Using Custom AI Agents, CI/CD, DevSecOps, and hands-on industry discussions.",
+    "images": [
+      {
+        "src": "/events/k8s-trivandrum-2026/01-community-group.jpg",
+        "alt": "Community group photo at the Kubernetes Kerala Trivandrum Meetup 2026 in Technopark"
+      },
+      {
+        "src": "/events/k8s-trivandrum-2026/02-custom-ai-agents-talk.jpg",
+        "alt": "Session on Transforming Enterprise Operations Using Custom AI Agents"
+      },
+      {
+        "src": "/events/k8s-trivandrum-2026/03-cicd-devsecops-session.jpg",
+        "alt": "Technical talk covering CI/CD, DevOps, and DevSecOps workflows"
+      },
+      {
+        "src": "/events/k8s-trivandrum-2026/04-speaker-qa.jpg",
+        "alt": "Speaker and panel Q&A discussion at Technopark"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "DUK InnoFest — Smart India Hackathon 2025 (Team VisionX)",
+    "date": "2025",
+    "venue": "Innovation Club · Digital University Kerala, Thiruvananthapuram",
+    "description": "Participated in DUK InnoFest, organized by the Innovation Club at Digital University Kerala, representing Team VisionX for Smart India Hackathon 2025 (SIH25019 — Smart Education). Collaborated with teammates to build and pitch a Digital Learning Platform for Rural School Students in Nabha.",
+    "images": [
+      {
+        "src": "/events/duk-innofest-2025/01-team-visionx-pitch.jpg",
+        "alt": "Team VisionX presenting at DUK InnoFest, Digital University Kerala"
+      },
+      {
+        "src": "/events/duk-innofest-2025/02-team-building.jpg",
+        "alt": "Team collaborating on laptops during DUK InnoFest"
+      },
+      {
+        "src": "/events/duk-innofest-2025/03-sih25019-slide.png",
+        "alt": "Smart India Hackathon 2025 problem statement SIH25019 overview for Team VisionX"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Outlier Detection using Online Boxplot Algorithm",
+    "date": "M.Sc. Coursework",
+    "venue": "Digital University Kerala · M.Sc. Computer Science (Data Analytics)",
+    "description": "Presented our coursework research on \"Outlier Detection using Online Boxplot Algorithm\" as part of the M.Sc. Computer Science (Data Analytics) program, covering evaluation across synthetic distributions and real-world streaming IT operational datasets using precision, recall, and F1-score.",
+    "images": [
+      {
+        "src": "/events/msc-online-boxplot/02-datasets-evaluation.jpg",
+        "alt": "Presenting dataset evaluation for the Online Boxplot Algorithm"
+      },
+      {
+        "src": "/events/msc-online-boxplot/01-methodology-slide.jpg",
+        "alt": "Team presenting evaluation setup and methodology slide"
+      },
+      {
+        "src": "/events/msc-online-boxplot/03-presentation-podium.jpg",
+        "alt": "Presenting findings at the podium during M.Sc. seminar"
+      }
+    ]
   }
 ]

@@ -24,10 +24,12 @@ import {
 import { getContentData } from '@/lib/content';
 import { ProjectCard } from '@/components/ProjectCard';
 import { ProjectModal } from '@/components/ProjectModal';
+import { EventsSection } from '@/components/EventsSection';
 import { ContactSection } from '@/components/ContactSection';
 import type {
   CertificateItem,
   EducationItem,
+  EventItem,
   ProfileData,
   ProjectItem,
   ResumeItem,
@@ -40,6 +42,7 @@ const NAV_LINKS = [
   { label: 'Projects', href: '#projects' },
   { label: 'Education', href: '#education' },
   { label: 'Certifications', href: '#certificates' },
+  { label: 'Events', href: '#events' },
   { label: 'Resume', href: '#resumes' },
   { label: 'Contact', href: '#contact' },
 ];
@@ -98,6 +101,7 @@ export default function PortfolioPage() {
   const projects = getContentData<ProjectItem[]>('projects');
   const education = getContentData<EducationItem[]>('education');
   const certificates = getContentData<CertificateItem[]>('certificates');
+  const gallery = getContentData<EventItem[]>('gallery');
   const resumesList = getContentData<ResumeItem[]>('resumes');
 
   const isDark = theme === 'dark';
@@ -425,9 +429,6 @@ export default function PortfolioPage() {
                 />
               </div>
             </div>
-            <p className={`text-xs font-mono text-center ${isDark ? 'text-slate-400' : 'text-slate-500'}`}>
-              {profile.tagline}
-            </p>
           </div>
         </div>
 
@@ -817,6 +818,9 @@ export default function PortfolioPage() {
           </div>
         </div>
       </section>
+
+      {/* EVENTS & HIGHLIGHTS SECTION */}
+      <EventsSection events={gallery} isDark={isDark} />
 
       {/* RESUME SECTION */}
       <section
