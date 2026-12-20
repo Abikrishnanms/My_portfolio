@@ -907,7 +907,7 @@ export default function PortfolioPage() {
         }`}
       >
         <div className="max-w-[1200px] mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-medium">
-          <p>© 2026 {profile.name}. Built with Next.js &amp; Tailwind CSS.</p>
+          <p>© 2026 {profile.name}</p>
           <a
             href="#home"
             className="inline-flex items-center gap-1 hover:text-blue-500 transition"
